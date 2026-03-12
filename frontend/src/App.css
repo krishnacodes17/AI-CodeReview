@@ -1,0 +1,174 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+html,body,#root{
+  height: 100%;
+  width: 100%;
+}
+
+
+main{
+  height: 100%;
+  width: 100%;
+  padding: 1.5rem;
+  display: flex;
+  gap: 1rem;
+
+}
+
+main .left , main .right{
+  height: 100%;
+  width: 50%;
+  border-radius: 10px;
+  overflow-x: scroll;
+  overflow-x: hidden;
+}
+
+
+main .left{
+  /* background-color: #000000; */
+  position: relative;
+}
+.left .code,
+.code pre,
+.code pre code{
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  border-radius: .7rem;
+  /* background-color: #000000; */
+  color: #ffffff;
+}
+
+main .right{
+  background-color: #0d1117;
+  padding: 1rem;
+  font-size:1.8rem ;
+}
+
+
+
+.right {
+  background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
+  color: #1f2937;
+  /* slate-800 */
+  padding: 20px;
+  overflow-y: auto;
+  font-size: 14px;
+  line-height: 1.7;
+  border-left: 1px solid #e5e7eb;
+}
+
+/* Markdown code block */
+.right pre {
+  background-color: #0f1522;
+  /* dark slate for contrast */
+  padding: 14px 16px;
+  border-radius: 8px;
+  overflow-x: auto;
+  font-size: 13px;
+  border: 1px solid #020617;
+  font-size: 15px;
+    line-height: 1.8;
+}
+
+/* Code inside block */
+.right pre code {
+  color: #e5e7eb;
+  font-size: 30px;
+  font-family: "Fira Code", "JetBrains Mono", monospace;
+}
+
+/* Inline code */
+.right :not(pre)>code {
+  background-color: #c4ceee;
+  color: #141414;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-size: 22px;
+}
+
+/* Headings */
+.right h1 {
+  color: #1e40af;
+  border-bottom: 1px solid #e5e7eb;
+  padding-bottom: 6px;
+}
+
+.right h2 {
+  color: #1d4ed8;
+}
+
+.right h3 {
+  color: #2563eb;
+}
+
+/* Paragraphs */
+.right p {
+  margin: 10px 0;
+}
+
+/* Lists */
+.right ul,
+.right ol {
+  padding-left: 22px;
+}
+
+.right li {
+  margin: 6px 0;
+}
+
+/* Blockquote (AI explanation) */
+.right blockquote {
+  border-left: 3px solid #2563eb;
+  padding-left: 12px;
+  color: #4b5563;
+  margin: 12px 0;
+  background-color: #f1f5f9;
+}
+
+/* Links */
+.right a {
+  color: #2563eb;
+  text-decoration: none;
+}
+
+.right a:hover {
+  text-decoration: underline;
+}
+
+/* Scrollbar (Chrome) */
+.right::-webkit-scrollbar {
+  width: 8px;
+}
+
+.right::-webkit-scrollbar-thumb {
+  background-color: #c7d2fe;
+  border-radius: 4px;
+}
+
+.right::-webkit-scrollbar-track {
+  background-color: #f8fafc;
+}
+
+
+
+
+main .left .review{
+  position: absolute;
+  bottom: 2rem;
+  right: 2rem;
+  background-color: #eaf1fdc0;
+  border-radius: .7rem;
+  padding: 1.5rem 4rem;
+  color: #161414;
+  letter-spacing: .3rem;
+  font-size: 1.8rem;
+  font-weight: 600;
+  cursor: pointer;
+  user-select: none;
+}

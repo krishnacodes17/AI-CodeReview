@@ -1,0 +1,20 @@
+const express = require("express")
+const aiRoutes= require("./routes/ai.routes")
+const cors = require("cors")
+const app = express();
+app.use(express.json())
+
+app.use(
+  cors({
+    origin: "http://localhost:5173", // frontend URL
+    methods: ["GET", "POST", "PUT", "DELETE"],
+    credentials: true, // cookies / auth
+  })
+);
+
+
+
+app.use("/ai",aiRoutes)
+
+
+module.exports=app
